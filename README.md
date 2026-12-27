@@ -139,3 +139,7 @@ If vir-gtk's useful to you and you'd like to chip in:
   ```
   bc1qkge6zr45tzqfwfmvma2ylumt6mg7wlwmhr05yv
   ```
+
+## On the site
+
+The [vir-gtk entry](https://virinvictus.github.io/codex/vir-gtk/) in the Vir Invictus software catalogue.
